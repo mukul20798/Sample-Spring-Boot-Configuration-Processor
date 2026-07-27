@@ -1,6 +1,6 @@
 plugins {
-    id 'org.springframework.boot' version '2.7.3'
-    id 'io.spring.dependency-management' version '1.0.13.RELEASE'
+    id 'org.springframework.boot' version '2.7.18'
+    id 'io.spring.dependency-management' version '1.0.15.RELEASE'
     id 'java'
 }
 
@@ -11,6 +11,10 @@ sourceCompatibility = '11'
 repositories {
     mavenCentral()
 }
+
+ext['spring-framework.version'] = '5.3.39'
+ext['snakeyaml.version'] = '1.33'
+ext['logback.version'] = '1.2.13'
 
 dependencies {
     implementation 'org.springframework.boot:spring-boot-starter'
